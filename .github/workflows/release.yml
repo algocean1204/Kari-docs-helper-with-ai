@@ -41,7 +41,7 @@ jobs:
           [ "$pub" = "$ver" ] || fail "태그의 판($ver)이 app/pubspec.yaml의 판($pub)과 다릅니다"
           # 지난 태그보다 크고, 그 뒤 커밋 제목으로 계산한 규칙의 판과 같아야 한다(1.0.0은 유지 관리자가 정하므로 받는다).
           bash app/scripts/next_version.sh --check "$ver" "$sha" || fail "판 ${ver}가 판 번호 규칙에 맞지 않습니다"
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
